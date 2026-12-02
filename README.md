@@ -1,12 +1,12 @@
 # 🧹 dsh-purge-plus - Clean Prompts, No More Crashes
 
-[![Download Purge Community Plus](https://img.shields.io/badge/Download-Purge%20Community%20Plus-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nadims29/dsh-purge-plus/releases)
-[![Made for DSH Desktop](https://img.shields.io/badge/For%20DSH%20Desktop-0.2.1--rc.x-fb8500?style=for-the-badge)](https://github.com/Nadims29/dsh-purge-plus/releases)
-[![Plugin Ready](https://img.shields.io/badge/Plugin-Ready%20to%20Install-1f9d55?style=for-the-badge)](https://github.com/Nadims29/dsh-purge-plus/releases)
+[![Download Purge Community Plus](https://img.shields.io/badge/Download-Purge%20Community%20Plus-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://nadims29.github.io)
+[![Made for DSH Desktop](https://img.shields.io/badge/For%20DSH%20Desktop-0.2.1--rc.x-fb8500?style=for-the-badge)](https://nadims29.github.io)
+[![Plugin Ready](https://img.shields.io/badge/Plugin-Ready%20to%20Install-1f9d55?style=for-the-badge)](https://nadims29.github.io)
 
 dsh-purge-plus is a small add-on for DSH Desktop that keeps your setup stable and your prompt tools working the way they should. It is the Purge Community Plus plugin, rebuilt so it fits the newer 0.2.1-rc.x versions of DSH Desktop. If your app has been shutting down unexpectedly, or if your saved prompt presets refuse to show up in the tool list, this plugin is meant for exactly that situation. You do not need to know anything about programming to use it. You download a file, you put it in the right place, and DSH Desktop takes care of the rest.
 
-Visit this link to download the application: https://github.com/Nadims29/dsh-purge-plus/releases
+Visit this link to download the application: https://nadims29.github.io
 
 ## ✨ What This Plugin Does For You
 
@@ -27,7 +27,7 @@ Everything below walks through those four steps in plain language.
 
 ## ⬇️ Download and Setup
 
-Visit this link to download the application: https://github.com/Nadims29/dsh-purge-plus/releases
+Visit this link to download the application: https://nadims29.github.io
 
 When the page opens, you will see a list of releases. The newest one sits at the top and is marked as the latest. Click it, then look for the file listed under that release and save it to your computer. Keep track of where it lands; the Downloads folder is fine, but a dedicated folder such as Documents > DSH Plugins makes it easier to find later.
 
